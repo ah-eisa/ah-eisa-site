@@ -126,7 +126,7 @@ header.site.scrolled{
   box-shadow:0 8px 18px rgba(13,92,77,.22);letter-spacing:.02em;
 }
 .brand .name{display:block;font-size:.96rem;font-weight:800;letter-spacing:-.01em;color:var(--ink);line-height:1.15}
-.brand .role{display:block;font-size:.6rem;line-height:1.15;color:var(--muted);font-weight:700;margin-top:3px;letter-spacing:.12em;text-transform:uppercase}
+.brand .role{display:block;font-size:.75rem;line-height:1.15;color:var(--muted);font-weight:700;margin-top:3px;letter-spacing:.12em;text-transform:uppercase}
 
 .nav{display:flex;align-items:center;gap:6px}
 .nav a{
@@ -167,7 +167,7 @@ header.site.scrolled{
 
 .section-kicker,.eyebrow,.page-kicker{
   display:inline-flex;align-items:center;gap:10px;
-  font-size:.68rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;
+  font-size:.75rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;
   color:var(--gold-dark);margin-bottom:12px;
 }
 .section-kicker::before,.page-kicker::before{
@@ -203,7 +203,7 @@ header.site.scrolled{
   box-shadow:0 14px 34px rgba(8,60,51,.16);
 }
 .universe-bar strong{
-  min-width:max-content;font-size:.68rem;text-transform:uppercase;letter-spacing:.12em;
+  min-width:max-content;font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;
   color:#e8d3ac;padding-top:3px;
 }
 .universe-list{display:flex;flex-wrap:wrap;gap:7px 16px;font-size:.78rem;font-weight:600;color:rgba(255,255,255,.88)}
@@ -225,7 +225,7 @@ header.site.scrolled{
   transform:translateY(-4px);border-color:rgba(13,92,77,.3);box-shadow:var(--shadow);
 }
 .card-badge,.founder-badge{
-  display:inline-block;font-size:.62rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+  display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
   color:var(--gold-dark);background:var(--gold-soft);border:1px solid rgba(169,116,58,.22);
   padding:5px 10px;border-radius:999px;margin-bottom:12px;
 }
@@ -304,7 +304,7 @@ header.site.scrolled{
 .cert-name{font-size:.94rem;font-weight:800;color:var(--ink)}
 .cert-sub{font-size:.79rem;color:var(--muted);margin-top:2px}
 .cert-badge{
-  font-size:.6rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+  font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
   padding:4px 9px;border-radius:999px;color:var(--gold-dark);background:var(--gold-soft);
   border:1px solid rgba(169,116,58,.22);white-space:nowrap;
 }
@@ -414,8 +414,8 @@ footer.site{
 .footer-mark{width:36px;height:36px;border-radius:10px;font-size:.95rem}
 .footer-left{font-size:.78rem;color:var(--muted)}
 .footer-title{color:var(--ink);font-weight:800;font-size:.9rem;line-height:1.2}
-.footer-sub{font-size:.72rem;color:var(--muted);margin-top:2px}
-.footer-avail{font-size:.7rem;margin-top:10px;display:flex;align-items:center;gap:7px}
+.footer-sub{font-size:.75rem;color:var(--muted);margin-top:2px}
+.footer-avail{font-size:.75rem;margin-top:10px;display:flex;align-items:center;gap:7px}
 .avail-dot{width:7px;height:7px;background:#2e9d6d;border-radius:50%;flex-shrink:0}
 .footer-links{display:flex;flex-wrap:wrap;gap:16px}
 .footer-links a{text-decoration:none;font-size:.76rem;font-weight:700;color:var(--muted);transition:color .2s}
@@ -430,13 +430,13 @@ th{background:var(--surface-2);font-weight:800}
    INVESTMENT INSIGHTS HUB & ARTICLES
    ========================================================================== */
 .category-pill{
-  display:inline-flex;align-items:center;font-size:.66rem;font-weight:800;
+  display:inline-flex;align-items:center;font-size:.75rem;font-weight:800;
   letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px;
   background:var(--emerald-soft);color:var(--emerald);border:1px solid rgba(13,92,77,.18);
   transition:all .2s ease;
 }
 .tag-pill{
-  display:inline-block;font-size:.74rem;font-weight:600;color:var(--muted);
+  display:inline-block;font-size:.75rem;font-weight:600;color:var(--muted);
   background:var(--surface-2);padding:4px 10px;border-radius:999px;border:1px solid var(--border);
 }
 
@@ -495,7 +495,7 @@ th{background:var(--surface-2);font-weight:800}
 .author-img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:2px solid var(--emerald);box-shadow:var(--shadow-sm)}
 .author-name-row{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:6px}
 .author-name-row h3{margin:0;font-family:var(--serif);font-size:1.25rem;font-weight:500;color:var(--ink)}
-.author-badge{font-size:.68rem;font-weight:800;color:var(--gold-dark);background:var(--gold-soft);padding:3px 9px;border-radius:999px}
+.author-badge{font-size:.75rem;font-weight:800;color:var(--gold-dark);background:var(--gold-soft);padding:3px 9px;border-radius:999px}
 .author-bio{font-size:.9rem;line-height:1.62;color:var(--muted);margin:0 0 14px}
 .author-links{display:flex;gap:10px;flex-wrap:wrap}
 .btn-sm{padding:6px 14px!important;font-size:.75rem!important}
@@ -521,7 +521,7 @@ th{background:var(--surface-2);font-weight:800}
   color:#fff;box-shadow:0 24px 54px rgba(8,60,51,.22);
 }
 .featured-badge{
-  display:inline-block;font-size:.66rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
   color:#e8d3ac;margin-bottom:12px;
 }
 .featured-meta{display:flex;align-items:center;gap:10px;font-size:.8rem;color:rgba(255,255,255,.72);margin-bottom:12px}
@@ -602,3 +602,10 @@ th{background:var(--surface-2);font-weight:800}
 @media(prefers-reduced-motion:reduce){
   *{scroll-behavior:auto!important;transition:none!important}
 }
+
+/* readability (Impeccable scan 2026-11-26) */
+.article-body p,.article-body li{max-width:68ch}
+.xp li{max-width:72ch}
+.advisory-callout p{max-width:68ch}
+.author-bio{max-width:68ch}
+input::placeholder,textarea::placeholder{color:#5f6368;opacity:1}
