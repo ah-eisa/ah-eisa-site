@@ -165,7 +165,7 @@ This is a dated market commentary using the 20 October 2026 close and company up
 
 ### About the Author
 
-**Ahmed Eisa** is a UAE CMA-Accredited Investment Portfolio Manager with more than 16 years of experience across regulated banking, wealth management, multi-asset portfolios, investment products, Islamic finance, digital wealth platforms and digital assets. Based in Abu Dhabi, he focuses on portfolio strategy, GCC and global markets, regulated digital-asset investment, and the intersection of traditional investment management with emerging financial infrastructure. He is also the founder of EisaX Intelligence.
+**Ahmed Eisa** is a UAE CMA-Accredited Investment Portfolio Manager with more than 16 years of experience across regulated banking, wealth management, multi-asset portfolios, investment products, Islamic finance, digital wealth platforms and digital assets. Based in Abu Dhabi, he focuses on portfolio strategy, GCC and global markets, regulated digital-asset investment, and the intersection of traditional investment management with emerging financial infrastructure.
 
 **Ahmed Eisa**  
 UAE CMA-Accredited Investment Portfolio Manager  

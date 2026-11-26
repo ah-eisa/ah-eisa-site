@@ -10,9 +10,9 @@ from datetime import datetime
 SITE_URL = "https://ah-eisa.com"
 AUTHOR_NAME = "Ahmed Eisa"
 AUTHOR_ROLE = "UAE CMA-Accredited Investment Portfolio Manager"
-AUTHOR_IMG = "https://res.cloudinary.com/dfh3erwx1/image/upload/v1760280190/IMG_0073_vzkxvd.png"
+AUTHOR_IMG = "/assets/images/ahmed-eisa-portrait.webp"
 AUTHOR_LINKEDIN = "https://linkedin.com/in/ahmedeisa85"
-AUTHOR_BIO = "Over 16 years across regulated banking, multi-asset portfolio advisory, digital wealth platforms, and Islamic finance. Founder of EisaX Intelligence and Investment Portfolio Manager at Emirates Coin Investment, based in Abu Dhabi, UAE."
+AUTHOR_BIO = "17+ years of professional experience, including over a decade across regulated banking, multi-asset portfolio advisory, digital wealth platforms, and Islamic finance. Investment Portfolio Manager at Emirates Coin Investment, based in Abu Dhabi, UAE."
 
 CATEGORIES = [
     "Portfolio Strategy",
@@ -226,9 +226,15 @@ def generate_article_page(article, all_articles):
   }}
   </script>
 
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0d5c4d">
+  <script>!function(){{try{{var t=localStorage.getItem('theme')||'light';document.documentElement.setAttribute('data-theme',t);}}catch(e){{}}}}();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="icon" href="/assets/icons/ae-logo.svg">
-  <link rel="stylesheet" href="/style.css?v=20261022-content">
-  <script src="/main.js?v=20261022-security" defer></script>
+  <link rel="stylesheet" href="/style.css?v=20261126-emerald2">
+  <script src="/main.js?v=20261126-emerald2" defer></script>
 </head>
 <body class="article-page">
 <header id="site-header"></header>
@@ -290,7 +296,7 @@ def generate_article_page(article, all_articles):
       <p class="author-bio">{AUTHOR_BIO}</p>
       <div class="author-links">
         <a href="{AUTHOR_LINKEDIN}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Connect on LinkedIn</a>
-        <a href="/assets/pdf/Ahmed_Eisa_Investment_CV.pdf" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Download Investment CV</a>
+        <a href="/assets/pdf/Ahmed_Eisa_CV.pdf" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Download CV</a>
       </div>
     </div>
   </section>
@@ -475,9 +481,15 @@ def generate_insights_index(articles):
   <meta name="twitter:description" content="Curated analysis on portfolio management, asset allocation, digital assets, and wealth advisory by Ahmed Eisa.">
   <meta name="twitter:image" content="{SITE_URL}/assets/images/ah-eisa-og.png">
   <meta name="twitter:url" content="{SITE_URL}/insights">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0d5c4d">
+  <script>!function(){{try{{var t=localStorage.getItem('theme')||'light';document.documentElement.setAttribute('data-theme',t);}}catch(e){{}}}}();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="icon" href="/assets/icons/ae-logo.svg">
-  <link rel="stylesheet" href="/style.css?v=20261022-content">
-  <script src="/main.js?v=20261022-security" defer></script>
+  <link rel="stylesheet" href="/style.css?v=20261126-emerald2">
+  <script src="/main.js?v=20261126-emerald2" defer></script>
 </head>
 <body class="insights-index-page">
 <header id="site-header"></header>
@@ -591,42 +603,64 @@ document.addEventListener('DOMContentLoaded', function() {{
     print("  Generated insights.html and blog.html")
 
 def update_homepage(latest_articles):
-    if not os.path.exists("index.html"):
+    if not os.path.exists("index.html") or not latest_articles:
         return
     with open("index.html", "r", encoding="utf-8") as f:
         content = f.read()
 
-    cards = []
-    for a in latest_articles:
-        cards.append(f"""
-      <article class="card insight-home-card">
-        <div class="card-meta">
-          <span class="category-pill">{a['category']}</span>
-          <span class="date">{a['formatted_date']}</span>
-        </div>
-        <h3><a href="/insights/{a['slug']}">{a['title']}</a></h3>
-        <p>{a['excerpt'][:140]}...</p>
-        <a href="/insights/{a['slug']}" class="read-link">Read analysis &rarr;</a>
-      </article>""")
+    lead = latest_articles[0]
+    side_articles = latest_articles[1:3]
+    side_cards = []
+    for idx, a in enumerate(side_articles, start=1):
+        side_cards.append(f"""          <a class="insight-item reveal" data-delay="{idx}" href="/insights/{a['slug']}">
+            <div class="i-meta">
+              <span class="i-cat">{a['category']}</span>
+              <span class="i-date">{a['formatted_date']}</span>
+            </div>
+            <h4>{a['title']}</h4>
+            <p>{a['excerpt'][:145]}</p>
+            <span class="i-more">Read analysis
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
+            </span>
+          </a>""")
 
-    section_html = f"""
-  <!-- LATEST INVESTMENT INSIGHTS -->
-  <section class="section insights-home-section" aria-label="Latest Investment Insights">
-    <div class="section-head">
-      <div>
-        <div class="section-kicker">Thought Leadership</div>
-        <h2>Latest Investment Insights</h2>
+    section_html = f"""  <!-- LATEST INVESTMENT INSIGHTS -->
+  <section class="section insights-home-section" id="insights" aria-label="Latest Investment Insights">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker reveal">Thought leadership</div>
+          <h2 class="reveal" data-delay="1">Latest investment<br><em>insights</em></h2>
+        </div>
+        <p class="reveal" data-delay="2">
+          Independent commentary on multi-asset portfolio positioning, institutional asset flows,
+          UAE digital-asset regulation and wealth management.
+        </p>
       </div>
-      <p>Independent commentary and deep-dives on multi-asset portfolio positioning, institutional asset flows, UAE digital asset regulations, and wealth management.</p>
+      <div class="insights-grid">
+        <article class="featured reveal">
+          <div class="f-top">
+            <span class="f-pill">{lead['category']}</span>
+            <span class="f-date">{lead['formatted_date']}</span>
+          </div>
+          <h3>{lead['title']}</h3>
+          <p>{lead['excerpt'][:200]}</p>
+          <a class="f-link" href="/insights/{lead['slug']}">
+            Read the analysis
+            <span aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
+            </span>
+          </a>
+        </article>
+        <div class="insight-list">
+{chr(10).join(side_cards)}
+        </div>
+      </div>
+      <div class="section-foot reveal">
+        <a class="btn btn-ghost" href="/insights">View all investment insights &rarr;</a>
+      </div>
     </div>
-    <div class="cards">
-      {''.join(cards)}
-    </div>
-    <div class="cta-row">
-      <a class="btn btn-outline" href="/insights">View All Investment Insights &rarr;</a>
-    </div>
-  </section>
-"""
+  </section>"""
 
     # Check if section already exists
     if 'class="section insights-home-section"' in content:

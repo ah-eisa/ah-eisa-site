@@ -1,5 +1,81 @@
 [
   {
+    "slug": "higher-yields-opportunity-cost-stocks-gold-crypto",
+    "title": "Higher Yields Are Changing the Opportunity Cost of Every Investment",
+    "date": "2026-11-11",
+    "formatted_date": "November 11, 2026",
+    "category": "Portfolio Strategy",
+    "tags": [
+      "Bond Yields",
+      "Treasuries",
+      "Equities",
+      "Gold",
+      "Bitcoin",
+      "Asset Allocation"
+    ],
+    "author": "Ahmed Eisa",
+    "hero_image": "/assets/images/ahmed-eisa-portrait.webp",
+    "excerpt": "Why bond yields reshape equity valuations, gold's opportunity cost and Bitcoin's risk profile, and how portfolio managers can distinguish a growth shock from an inflation shock.",
+    "reading_time": "9 min read",
+    "url": "insights/higher-yields-opportunity-cost-stocks-gold-crypto.html"
+  },
+  {
+    "slug": "the-wealth-management-gap",
+    "title": "Wealthy in Assets. Poor in Portfolio Structure.",
+    "date": "2026-11-08",
+    "formatted_date": "November 08, 2026",
+    "category": "Wealth Management",
+    "tags": [
+      "GCC",
+      "Wealth Management",
+      "Portfolio Construction",
+      "Liquidity",
+      "Concentration Risk"
+    ],
+    "author": "Ahmed Eisa",
+    "hero_image": "/assets/images/ahmed-eisa-portrait.webp",
+    "excerpt": "Why Gulf investors need more than property, deposits and stocks: portfolio policy, liquidity, concentration and disciplined investment decisions.",
+    "reading_time": "7 min read",
+    "url": "insights/the-wealth-management-gap.html"
+  },
+  {
+    "slug": "dubai-real-estate-at-a-crossroads",
+    "title": "Dubai Real Estate at a Crossroads: Between Supply Pressure and Long-Term Opportunity",
+    "date": "2026-11-06",
+    "formatted_date": "November 06, 2026",
+    "category": "Portfolio Strategy",
+    "tags": [
+      "Dubai",
+      "Real Estate",
+      "Property Investment",
+      "Supply",
+      "Rental Yield"
+    ],
+    "author": "Ahmed Eisa",
+    "hero_image": "/assets/images/ahmed-eisa-portrait.webp",
+    "excerpt": "Dubai's property market is entering a more selective phase as new supply, softer rents and long-term demand reshape investment opportunities.",
+    "reading_time": "7 min read",
+    "url": "insights/dubai-real-estate-at-a-crossroads.html"
+  },
+  {
+    "slug": "when-politics-becomes-a-market-risk",
+    "title": "When Politics Becomes a Market Risk: Elections, AI and the Price of Uncertainty",
+    "date": "2026-11-06",
+    "formatted_date": "November 06, 2026",
+    "category": "Markets & Macro",
+    "tags": [
+      "US Elections",
+      "Market Volatility",
+      "Artificial Intelligence",
+      "Portfolio Strategy"
+    ],
+    "author": "Ahmed Eisa",
+    "hero_image": "/assets/images/ahmed-eisa-portrait.webp",
+    "excerpt": "How political uncertainty, AI valuations, volatility and market positioning interact, and what multi-asset investors should watch.",
+    "reading_time": "5 min read",
+    "url": "insights/when-politics-becomes-a-market-risk.html"
+  },
+  {
     "slug": "what-is-bitcoin-actually-correlated-with",
     "title": "What Is Bitcoin Actually Correlated With? Gold, Oil, Inflation or Liquidity?",
     "date": "2026-10-23",
@@ -15,7 +91,7 @@
       "Portfolio Strategy"
     ],
     "author": "Ahmed Eisa",
-    "hero_image": "https://res.cloudinary.com/dfh3erwx1/image/upload/v1760280190/IMG_0073_vzkxvd.png",
+    "hero_image": "/assets/images/ahmed-eisa-portrait.webp",
     "excerpt": "Bitcoin is often described as digital gold and an inflation hedge. The evidence is more nuanced: its relationship with gold, oil, inflation and liquidity changes across market regimes, with liquidity and risk conditions often explaining more than any single commodity comparison.",
     "reading_time": "10 min read",
     "url": "insights/what-is-bitcoin-actually-correlated-with.html"
@@ -34,7 +110,7 @@
       "Portfolio Strategy"
     ],
     "author": "Ahmed Eisa",
-    "hero_image": "https://res.cloudinary.com/dfh3erwx1/image/upload/v1760280190/IMG_0073_vzkxvd.png",
+    "hero_image": "/assets/images/ahmed-eisa-portrait.webp",
     "excerpt": "For one session, the market broadened beyond AI. The more important signal was what happened next: earnings pulled investors straight back, exposing the tension between exceptional growth and exceptional valuations.",
     "reading_time": "9 min read",
     "url": "insights/when-ai-didnt-lead-what-one-session-revealed-about-valuation.html"
@@ -159,25 +235,6 @@
     "excerpt": "A valuation and positioning summary focused on mega-cap concentration risk, small-cap opportunities, and the delicate balance between growth leadership and broader market breadth.",
     "reading_time": "3 min read",
     "url": "insights/q4-2025-stock-market-outlook.html"
-  },
-  {
-    "slug": "sca-readiness-in-practice",
-    "title": "Licence-to-Launch: SCA Readiness in Practice",
-    "date": "2025-10-01",
-    "formatted_date": "October 01, 2025",
-    "category": "Digital Assets",
-    "tags": [
-      "SCA",
-      "VARA",
-      "Regulatory Strategy",
-      "Digital Wealth",
-      "UAE Fintech"
-    ],
-    "author": "Ahmed Eisa",
-    "hero_image": "https://res.cloudinary.com/dfh3erwx1/image/upload/v1760280190/IMG_0073_vzkxvd.png",
-    "excerpt": "A practical roadmap from concept to regulatory go-live under the UAE SCA framework, connecting governance design and compliance documentation with real operating controls.",
-    "reading_time": "3 min read",
-    "url": "insights/sca-readiness-in-practice.html"
   },
   {
     "slug": "5-common-portfolio-mistakes",
